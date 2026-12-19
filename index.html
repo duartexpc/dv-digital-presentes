@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DV Digital | Recomendador de Presentes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DV Digital</h1>
+    <p>Encontre o presente ideal para surpreender quem você ama.</p>
+    <span class="subtitulo">Escolha para quem é, a ocasião e seu orçamento. Nós encontramos ideias para você!</span>
+</header>
+
+    <main>
+        <section class="apresentacao">
+            <h2>Não sabe o que presentear?</h2>
+            <p>Responda algumas perguntas e descubra sugestões especiais!</p>
+        </section>
+
+        <section class="formulario">
+            <h2>Vamos encontrar seu presente</h2>
+
+            <label for="destinatario">Para quem é o presente?</label>
+       <select id="destinatario">
+    <option value="">Selecione para quem é o presente</option>
+    <option value="mae">Mãe</option>
+    <option value="pai">Pai</option>
+    <option value="amigo">Amigo(a)</option>
+    <option value="namorado">Namorado(a)</option>
+    <option value="crianca">Criança</option>
+    <option value="familia">Família</option>
+</select>
+
+            <label for="ocasiao">Qual é a ocasião?</label>
+        <select id="ocasiao">
+    <option value="">Selecione a ocasião</option>
+    <option value="aniversario">Aniversário</option>
+    <option value="natal">Natal</option>
+    <option value="dia-especial">Uma data especial</option>
+    <option value="surpresa">Surpresa</option>
+    <option value="dia-maes">Dia das Mães</option>
+    <option value="dia-pais">Dia dos Pais</option>
+    <option value="formatura">Formatura</option>
+    <option value="dia-namorados">Dia dos Namorados</option>
+    <option value="amigo-secreto">Amigo secreto</option>
+    <option value="cha-bebe">Chá de bebê</option>
+    <option value="casamento">Casamento</option>
+    <option value="dia-criancas">Dia das Crianças</option>
+</select>
+            <label for="orcamento">Qual é seu orçamento?</label>
+            <select id="orcamento">
+                <option value="">Selecione</option>
+                <option value="50">Até R$ 50</option>
+                <option value="100">Até R$ 100</option>
+                <option value="200">Até R$ 200</option>
+                <option value="280">Até R$ 280</option>
+            </select>
+
+            <button id="btnRecomendar">Encontrar presentes</button>
+
+    <div id="resultados"></div>
+
+<div id="modalDetalhes" class="modal">
+    <div class="modal-conteudo">
+        <button class="fechar-modal" onclick="fecharDetalhes()">×</button>
+
+        <h2 id="modalNome"></h2>
+
+        <p id="modalPreco"></p>
+
+  <p id="modalDescricao"></p>
+
+<a id="modalComprar" class="botao-detalhes"
+   href="#"
+   target="_blank"
+   rel="noopener noreferrer">
+    Encontrar onde comprar
+</a>
+
+</div>
+</div>
+        </section>
+    </main>
+<footer class="rodape">
+    <h3>DV Digital</h3>
+    <p>Ideias criativas para tornar cada momento especial.</p>
+    <span>© 2026 DV Digital. Todos os direitos reservados.</span>
+</footer>
+    <script src="script.js"></script> 
+
+</body>
+</html>
